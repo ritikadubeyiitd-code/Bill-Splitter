@@ -6,6 +6,19 @@
 <body>
   <h1>Food Bill Splitter</h1>
   <p>Split a group food order fairly, including delivery, GST and discounts.</p>
+    <h2>Who ordered what</h2>
+  <p>Person 1: <input id="n1" placeholder="Name"> ₹ <input id="a1" type="number"></p>
+  <p>Person 2: <input id="n2" placeholder="Name"> ₹ <input id="a2" type="number"></p>
+  <p>Person 3: <input id="n3" placeholder="Name"> ₹ <input id="a3" type="number"></p>
+
+  <h2>Extras on the bill</h2>
+  <p>Delivery fee ₹ <input id="delivery" type="number" value="0"></p>
+  <p>Packaging ₹ <input id="packing" type="number" value="0"></p>
+  <p>GST % <input id="gst" type="number" value="5"></p>
+  <p>Discount ₹ <input id="discount" type="number" value="0"></p>
+
+  <button>Split the bill</button>
+  <div id="result"></div>
   <p>Made by Ritika Dubey</p>
 </body>
 </html>
